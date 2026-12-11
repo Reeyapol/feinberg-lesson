@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 410" fill="none">
+  <title>ผังโต๊ะทดลองเปรียบเทียบการวางสัญลักษณ์บัตรเครดิต</title>
+  <defs>
+    <pattern id="dots" width="9" height="9" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r=".85" fill="#6691aa" opacity=".43"/></pattern>
+    <pattern id="hatch" width="4" height="4" patternUnits="userSpaceOnUse"><path d="M-1 1l2-2M0 4l4-4M3 5l2-2" stroke="#315a7e" opacity=".53" stroke-width=".8"/></pattern>
+    <pattern id="shadow" width="5" height="5" patternUnits="userSpaceOnUse"><path d="M0 5l5-5" stroke="#63859c" opacity=".34"/></pattern>
+    <g id="desk" stroke="#244f76" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round">
+      <path d="m14 193 127 56 146-75-129-43z" fill="url(#shadow)" stroke="none"/>
+      <!-- Each desk has the same chair, notebook and pencil. -->
+      <g fill="#c2d4de">
+        <path d="m140 103-1 61 5 2 1-61m48-13 3 49 5 2-3-52m-30 28 2 63 5 2-2-63"/>
+        <path d="m162 71-6-45q0-5 4-7l48-22q6-2 7 3l5 43-54 27z" fill="#9cbbd0"/>
+        <path d="m163 68-6-44 54-24 6 43z" fill="url(#hatch)"/>
+        <path d="m167 66 2 14m40-32 1 14" stroke-width="4"/>
+        <path d="m125 95 52 21 43-24-51-21z" fill="#a6c3d4"/><path d="m125 95 1 5 51 21v-5m0 5 43-24v-5"/>
+      </g>
+      <g fill="#c0d2df">
+        <path d="m47 104 1 87 6 3 4-3 1-83m-11 83 5 2 1-87"/>
+        <path d="m142 147 1 85 6 3 5-3 1-88m-12 88 6 2 1-86"/>
+        <path d="m238 98-2 87 5 3 5-3 3-91m-13 91 5 2 3-91"/>
+      </g>
+      <path d="m44 101 103 47 101-51-2 13-99 50-103-47z" fill="#9bbbd0"/>
+      <path d="m147 148 101-51-2 13-99 50z" fill="url(#hatch)"/>
+      <path d="m32 99 108-57 120 48-112 58z" fill="#faf8ee"/>
+      <path d="m32 99 116 49v6L32 105z" fill="#bed2dd"/><path d="m148 148 112-58v6l-112 58z" fill="#92b2c8"/>
+      <g stroke-width="1.3">
+        <path d="m126 97 36-18 29 12-37 19z" fill="#bfd2dc"/>
+        <path d="m126 94 36-18 29 12-37 19z" fill="#fbfaf1"/>
+        <path d="m132 94 31-15m-28 16 18 8m-12-12 19 8m-14-11 15 6" stroke="#92aab7"/>
+        <path d="m184 104 21-11 3 1-22 12-5 1z" fill="#385f7e"/>
+      </g>
+    </g>
+  </defs>
+  <path fill="#e1eaf0" d="M0 0h640v410H0z"/><path fill="url(#dots)" d="M0 0h640v410H0z"/>
+  <g stroke="#537690" opacity=".27" stroke-dasharray="4 6"><path d="m0 340 640-327M0 210l485 200m-255 0L640 200M132 0l508 201"/></g>
+  <g stroke="#436a89" opacity=".6"><path d="M17 28h18m-9-9v18m579-9h18m-9-9v18M17 383h18m-9-9v18m579-9h18m-9-9v18"/></g>
+  <use href="#desk" transform="translate(18 114)"/>
+  <use href="#desk" transform="translate(323 72)"/>
+  <g transform="translate(18 114)" stroke="#244f76" stroke-linejoin="round">
+    <path d="m73 96 28-14 22 9-28 15z" fill="#647f93" opacity=".45" stroke="none"/>
+    <path d="m76 95-5-20q-.6-3 2-4l27-13q2-1 3 2l5 20z" fill="#215993" stroke-width="1.8"/>
+    <path d="m73 77 30-15" stroke="#8cc1d6" stroke-width="3"/>
+    <path d="m77 86 8-4 1 4-8 4z" fill="#f7d884" stroke="none"/><path d="m91 83 12-6" stroke="#c5dce9" stroke-width="1.4"/>
+    <path d="m103 60 9 23-4-3z" fill="#a7c2d1"/>
+  </g>
+  <g stroke="#245ba7" stroke-width="1.6"><path d="M103 183 84 146H49"/><circle cx="103" cy="183" r="3.7" fill="#faf8f2"/></g>
+  <g fill="#245ba7" stroke="#245ba7" stroke-width="1.4"><circle cx="43" cy="145" r="14"/><circle cx="483" cy="53" r="14" fill="#e1eaf0"/><path d="M483 67v25l-20 16" fill="none"/></g>
+  <g font-family="Tahoma, sans-serif" font-weight="bold" font-size="17" text-anchor="middle"><text x="43" y="150" fill="#fff">ก</text><text x="483" y="58" fill="#245ba7">ข</text></g>
+</svg>
